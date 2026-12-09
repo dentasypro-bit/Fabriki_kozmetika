@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="bg"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фабрики за марката на Вени</title>
+<meta name="claude:search" content="Списък с проверени фабрики за козметика в България и ЕС, които правят продукти под собствена марка: масла и балсами за брада, шампоани, стилизиращи продукти за мъже и детски продукти за коса. Всяка фирма има телефон, имейл, минимално количество и какви документи дава. Има раздели с готови формули, разработка по поръчка, регистрация в CPNP и въпроси към фабриката.">
+<style>
+/* VOICE личен работен списък за Вени, кратък и ясен, като оригинала за добавките
+   IDEA телефонен указател на фабрики: виж, звънни, запиши
+   PICTURE самият списък: първите три за обаждане най-горе, зелените бутони са за звънене
+   COLOUR черна шапка, зелена черта, бял фон; зелено само за „звънни“ и „готово“
+   TYPE Segoe UI / Roboto, 17px; LAYOUT бутони-раздели, после една колона до 760px */
+:root{--ink:#111;--muted:#666;--g:#16a34a;--gd:#0f7a36;--gl:#eafbf0;--line:#e5e5e5;--bg:#fff;--y:#fff6db;--yb:#e0b400;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5;font-size:17px}
+header{background:#111;color:#fff;padding:18px 16px 14px;border-bottom:5px solid var(--g)}
+header h1{margin:0;font-size:22px}
+header p{margin:6px 0 0;font-size:14px;color:#cfcfcf}
+nav{background:#111;display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:10px max(12px,env(safe-area-inset-left,0px)) 12px}
+@media(min-width:700px){nav{grid-template-columns:repeat(3,1fr)}}
+.tab{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;border:0;background:#2a2a2a;color:#fff;padding:8px 10px;border-radius:12px;font-size:15px;line-height:1.25;cursor:pointer;text-decoration:none;overflow-wrap:anywhere}
+.tab.on{background:var(--g);font-weight:700}
+main{max-width:760px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left,0px)) 40px}
+h2{font-size:24px;margin:4px 0 12px}
+h3{font-size:18px;margin:22px 0 8px}
+ul,ol{padding-left:22px}li{margin:4px 0}
+a{color:var(--gd)}
+main p,main li,main h2,main h3,summary,.frow span{overflow-wrap:anywhere}
+.small{color:var(--muted);font-size:14px}
+.big{border:2px solid #111;border-radius:16px;padding:14px 16px;margin:14px 0}
+.big.ok{border-color:var(--g);background:var(--gl)}
+.big.warn{border-color:var(--yb);background:var(--y)}
+.big-h{font-weight:800;font-size:19px;margin-bottom:6px}
+.pick{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px dashed #9ad4ae}
+.pick:first-of-type{border-top:0}
+.pick-n{flex:0 0 36px;height:36px;border-radius:50%;background:#111;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.steps{padding-left:24px;margin:4px 0}.steps li{margin:8px 0}
+a.tel{display:inline-block;background:var(--g);color:#fff;font-weight:700;text-decoration:none;padding:6px 14px;border-radius:999px;margin:4px 4px 0 0;max-width:100%}
+.more{margin-left:6px;font-size:15px;color:#111}
+.files{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 14px}
+.files-h{font-weight:700;font-size:15px;margin-bottom:6px}
+.files ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;background:#fff;color:#111;border:2px solid #111;border-radius:999px;padding:7px 14px;font-size:15px;text-decoration:none}
+.flist{display:grid;gap:8px}
+.frow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:12px 14px;border:2px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink)}
+.frow b{font-size:17px}
+.frow span{grid-column:1;font-size:15px;color:#333}
+.frow i{grid-column:2;grid-row:1/span 4;align-self:center;font-style:normal;font-size:28px;color:var(--g)}
+.back{display:inline-block;margin:0 0 12px;font-weight:700;color:var(--gd);text-decoration:none}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;margin:10px 0}
+dt{color:var(--muted);font-size:15px}dd{margin:0}
+.copy{font:inherit;font-size:15px;border:2px solid #111;background:#111;color:#fff;border-radius:999px;padding:9px 16px;cursor:pointer;min-height:44px}
+.msg{font-size:14px;color:var(--gd);margin-left:8px}
+:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+@media (max-width:600px){body{font-size:16px}h2{font-size:22px}}
+</style></head>
+<body>
+<header><h1>Вени, ето фабриките за твоята марка</h1>
+<p>За мъже: брада, шампоан, стилизиране. За деца: продукти за коса. ✅ готови формули, само слагаш твоя етикет · 🔧 правят ти собствена рецепта · 👶 правят и детско · ❔ питай. Натисни зеления бутон и звъниш.</p></header>
+<nav id="nav">
+<a class="tab" href="#start" data-t="start">👉 Започни оттук</a>
+<a class="tab" href="#ready" data-t="ready">✅ Готови формули</a>
+<a class="tab" href="#custom" data-t="custom">🔧 По поръчка</a>
+<a class="tab" href="#kids" data-t="kids">👶 За децата</a>
+<a class="tab" href="#prices" data-t="prices">💶 Цени</a>
+<a class="tab" href="#reg" data-t="reg">📑 Регистрация</a>
+<a class="tab" href="#questions" data-t="questions">❓ Въпроси</a>
+</nav>
+<main>
+
+<section class="panel" id="p-start"><h2>Вени, откъде да започнеш</h2>
+<p>Търсих фабрики, които да ти дадат <b>готова, вече тествана формула</b>, а ти само да сложиш твоето име. Повечето правят и рецепта по поръчка, ако по-късно поискаш нещо само твое. Проверих всяка фирма на сайта ѝ, затова на всяка страница има линк към източника.</p>
+
+<div class="big ok">
+<div class="big-h">👉 Топ 3: оттук тръгни</div>
+<div class="pick"><div class="pick-n">1</div><div><b>Relina, Сливница</b><br>Правят шампоани и всякаква бяла козметика · Минимумът при рецепта по поръчка <b>се смята индивидуално</b>, готовите формули са от 3000 бр. · Най-много сертификати и две собствени лаборатории · Партида за 4–8 седмици<br>
+<a class="tel" href="tel:+359879343019">📞 Боряна 0879 343 019</a> <a href="#relina" data-go="relina" class="more">виж още</a></div></div>
+<div class="pick"><div class="pick-n">2</div><div><b>Odonata Cosmetics, София</b><br>Готови продукти за коса и бебета от <b>100 бройки</b> ✅ 👶 · Поемат досието, доклада и CPNP (250 € на продукт) ✅<br>
+<a class="tel" href="tel:0894715659">📞 Мирена 0894 715 659</a> <a href="#odonata" data-go="odonata" class="more">виж още</a></div></div>
+<div class="pick"><div class="pick-n">3</div><div><b>Hristina Cosmetics, Рила</b><br>Готов каталог за коса от <b>250 бройки</b> ✅ · Мостри за 2–3 дни, производство за 2–6 седмици · Поемат регистрацията (250 € на продукт) · Сертифицирани по ISO 22716 ✅<br>
+✉️ <a href="mailto:sales_hristina@abv.bg">sales_hristina@abv.bg</a> (първо само имейл) <a href="#hristina" data-go="hristina" class="more">виж още</a></div></div>
+<p class="small" style="margin:8px 0 0">Започни с Relina: най-сериозната фабрика, с много сертификати и собствени лаборатории. Питай колко е най-малката поръчка за теб, защото при тях се смята индивидуално. Odonata и Hristina са добър вариант с малко бройки, ако искаш първо да пробваш. Поискай от трите цена за едно и също, например шампоан 250 мл, и сравни.</p>
+</div>
+
+<div class="big">
+<div class="big-h">✂️ За брадата и стилизирането</div>
+<p style="margin:0">Готови формули за масло, балсам и вакса за брада има <a href="#kdcc" data-go="kdcc">KDCC</a> (📞 +359 884 054 176), с бебешки шампоан и всички документи. За помада и стилизиране виж <a href="#biopharma" data-go="biopharma">BioPharma</a> (📞 +359 887 527 017). Тези от топ 3 не правят брада.</p>
+</div>
+<p class="small">Друга голяма фабрика за по-късно: <a href="#ventoni" data-go="ventoni">Ventoni</a>. За детски шампоан има и <a href="#woodenspoon" data-go="woodenspoon">Wooden Spoon</a>, но там е премиум и по-скъпо. Кое колко струва за старт: <a href="#prices" data-go="prices">💶 Цени</a>. Всички с детски продукти са в раздела <a href="#kids" data-go="kids">👶 За децата</a>.</p>
+
+<div class="big">
+<div class="big-h">🧪 Искаш първо да пробваш с малко?</div>
+<p style="margin:0">Тези фирми имат готова барбър линия и приемат съвсем малки поръчки: <a href="#branded" data-go="branded">Branded Hair Products</a> (Нидерландия, от 12 бр.), <a href="#realbarber" data-go="realbarber">Real Barber</a> (Германия, от 24 бр.) и <a href="#kfcosmetic" data-go="kfcosmetic">KF-Cosmetic</a> (Германия, от 30 бр.). Документите там поемаш повече ти, виж <a href="#reg" data-go="reg">📑 Регистрация</a>.</p>
+</div>
+
+<div class="big">
+<div class="big-h">📞 Как да говориш с тях</div>
+<ol class="steps">
+<li><b>Кажи кой си и какво искаш:</b> „Аз съм фризьор и искам собствена марка: масло и балсам за брада, шампоан и стилизиращ продукт за мъже, и детски шампоан.“</li>
+<li><b>Питай за готовите формули:</b> „Имате ли готови формули за брада и коса? Пратете ми каталога.“</li>
+<li><b>Питай за документите и цената.</b> Всички въпроси са в раздела <a href="#questions" data-go="questions">❓ Въпроси</a>. Записвай какво ти казват.</li>
+<li><b>Поискай мостри</b> и ги пробвай на клиенти в салона, преди да поръчаш.</li>
+</ol>
+</div>
+
+<div class="big warn">
+<div class="big-h">⚠️ Две неща, които още никой не предлага готови</div>
+<ul class="steps"><li><b>Помада и глина за коса</b> като готова формула има само в Branded Hair Products и The Very Lab. Другите трябва да се питат изрично.</li>
+<li><b>Детски спрей за лесно разресване и детски гел</b> не открих като готова формула в нито една фирма. Питай за тях като разработка.</li></ul>
+</div>
+
+<h3>✅ С готови формули</h3>
+<div class="flist" id="list-ready"></div>
+<h3>🔧 Само по поръчка</h3>
+<div class="flist" id="list-custom"></div>
+<p class="small">Информацията е от сайтовете на фирмите (проверени на 09.12.2026) и от условия, които фабриките са дали за собствени марки. Където пише „не е публично“, фирмата не го казва и трябва да се пита. Цените се уточняват с всяка фабрика.</p>
+</section>
+
+<section class="panel" id="p-ready" hidden><h2>✅ Готови формули</h2>
+<p>Фирмата вече има тествана рецепта. Ти избираш продукт и аромат, а те го пълнят с твоя етикет. Така е най-бързо и най-евтино за старт.</p>
+<div class="flist" id="list-ready2"></div></section>
+
+<section class="panel" id="p-custom" hidden><h2>🔧 Само по поръчка</h2>
+<p>Тези фабрики правят рецепта специално за теб. Тя е само твоя, но отнема месеци и обикновено иска по-голяма поръчка. Добре е за втората стъпка, когато марката тръгне.</p>
+<div class="flist" id="list-custom2"></div></section>
+
+<section class="panel" id="p-kids" hidden><h2>👶 За детската линия</h2>
+<div class="big ok"><div class="big-h">Фирми с детски продукти</div><div class="flist" id="list-kids"></div></div>
+<div class="big warn"><div class="big-h">Какво е различното при детската козметика</div>
+<ul class="steps">
+<li><b>Докладът за безопасност се прави отделно за деца.</b> Оценителят трябва да знае, че продуктът е за деца, и на каква възраст. За деца под 3 години правилата са най-строги.</li>
+<li><b>Някои съставки са забранени или ограничени</b> за деца под 3 години, например някои консерванти. Затова формула за възрастни не става детска само с нов етикет.</li>
+<li><b>Опаковката не бива да прилича на храна или бонбон</b>, за да не я сбърка дете.</li>
+<li><b>Питай за тест за дразнене на очите</b> при шампоана. Етикетът „без сълзи“ трябва да е доказан.</li>
+</ul></div>
+<p class="small">Готов детски спрей за разресване и детски гел не открих при никоя фирма. Питай Odonata, Wooden Spoon, KDCC и Ventoni дали могат да ги разработят.</p>
+</section>
+
+<section class="panel" id="p-prices" hidden><h2>💶 Кои са най-изгодни</h2>
+<p>Цена на брой почти никоя фабрика не пише публично. Затова тук са подредени по това <b>колко пари ти трябват наведнъж за старт</b>: най-малката поръчка, таксите, които се знаят, и какво е известно за нивото им.</p>
+<div class="big ok"><div class="big-h">💶 Малко пари за старт</div><p class="small" style="margin:0 0 8px">Малки бройки. Добре за проба в салона.</p><div class="flist" id="lv1"></div></div>
+<div class="big"><div class="big-h">💶💶 Средно</div><p class="small" style="margin:0 0 8px">Няколкостотин бройки, често с регистрацията вътре.</p><div class="flist" id="lv2"></div></div>
+<div class="big warn"><div class="big-h">💶💶💶 Скъпо за старт</div><p class="small" style="margin:0 0 8px">Големи бройки или премиум производство. По-късно, когато марката тръгне.</p><div class="flist" id="lv3"></div></div>
+<div class="big"><div class="big-h">Как да сравниш реално</div>
+<p style="margin:0">Поискай от 3–4 фабрики цена за <b>едно и също</b>: „масло за брада 30 мл, 300 бр., с регистрацията и етикета“. Тогава цената на брой става ясна.</p></div>
+<p class="small">Известни цени: The Very Lab около €2–6 + ДДС на брой без опаковка. Регистрация (досие, оценка, CPNP) при Odonata и Hristina по 250 € на продукт. Нова формула при Hristina: 10 € на брой.</p>
+</section>
+
+<section class="panel" id="p-reg" hidden><h2>📑 Регистрация на козметика в ЕС</h2>
+<p>Всичко това идва от Регламент (ЕО) 1223/2009 за козметиката. Ако фабриката го поеме, на теб ти остава само да подпишеш и да продаваш.</p>
+<div class="big"><div class="big-h">Какво трябва да има всеки продукт</div>
+<ol class="steps">
+<li><b>Отговорно лице.</b> Фирма или човек в ЕС, който отговаря за продукта пред закона. Щом марката е твоя, по закон това си <b>ти</b>, освен ако писмено не го възложиш на някой друг, например на фабриката или на консултант. Питай всяка фабрика: „Можете ли да сте отговорно лице?“</li>
+<li><b>Доклад за безопасност (CPSR).</b> Пише го квалифициран оценител по формулата и тестовете. Без него продуктът не може да се продава.</li>
+<li><b>Досие на продукта (PIF).</b> Папка с формулата, доклада, тестовете и начина на производство. Пази се 10 години след последната продадена партида.</li>
+<li><b>Нотификация в CPNP.</b> Безплатна онлайн регистрация в портала на ЕС, преди първата продажба.</li>
+<li><b>Производство по ISO 22716 (GMP).</b> Това е стандартът за добра производствена практика при козметиката. Питай фабриката за сертификата.</li>
+</ol></div>
+<div class="big"><div class="big-h">Какво задължително пише на етикета</div>
+<ul class="steps">
+<li>Името и адресът на отговорното лице</li>
+<li>Количеството (мл или г)</li>
+<li>Срокът на годност или символът с отворено бурканче (например 12M)</li>
+<li>Предпазните мерки и номерът на партидата</li>
+<li>За какво служи продуктът и съставките по INCI</li>
+<li>В България текстът за потребителя е на български</li>
+</ul></div>
+<div class="big warn"><div class="big-h">Внимавай с обещанията</div>
+<p style="margin:0">Не пиши, че продуктът <b>лекува</b> или <b>спира косопада</b>. Козметиката може да подхранва, омекотява и оформя, но не и да лекува. Всяко обещание трябва да може да се докаже.</p></div>
+<p class="small">Когато фабриката каже „правим регистрацията“, питай точно кое от петте неща горе поема и кое остава за теб.</p>
+</section>
+
+<section class="panel" id="p-questions" hidden><h2>❓ Какво да питаш</h2>
+<p class="small">Питай едно по едно и си записвай отговорите.</p>
+<div class="big"><div class="big-h">Формулите</div><ol class="steps">
+<li>Имате ли <b>готови формули</b> за масло, балсам и вакса за брада? А за помада, глина или гел за коса?</li>
+<li>Имате ли готов <b>детски шампоан</b>? Може ли спрей за лесно разресване?</li>
+<li>Може ли да сменя <b>аромата</b>? Колко струва това?</li>
+<li>Формулата <b>само моя ли е</b>, или я продавате и на други марки?</li></ol></div>
+<div class="big"><div class="big-h">💶 Пари</div><ol class="steps" start="5">
+<li>Колко е <b>най-малката поръчка</b> от продукт и от аромат?</li>
+<li>Колко струва <b>един брой</b> при 100, 300 и 500 бройки? С опаковката ли е цената?</li>
+<li>Има ли <b>отделни такси</b> за мостри, доклад за безопасност, CPNP или етикет?</li>
+<li>Колко се плаща <b>предварително</b>?</li></ol></div>
+<div class="big"><div class="big-h">📑 Документи</div><ol class="steps" start="9">
+<li>Давате ли <b>доклад за безопасност (CPSR)</b> и досие на продукта?</li>
+<li>Вие ли правите <b>нотификацията в CPNP</b>?</li>
+<li>Можете ли да сте <b>отговорно лице</b>, или трябва да съм аз?</li>
+<li>Имате ли <b>ISO 22716 (GMP)</b>? Къде точно се произвежда?</li></ol></div>
+<div class="big"><div class="big-h">⏱️ Време и мостри</div><ol class="steps" start="13">
+<li>Може ли да получа <b>мостри</b>, преди да поръчам?</li>
+<li>След колко време е <b>готова първата партида</b>?</li>
+<li>Помагате ли с <b>опаковки и етикет</b>?</li></ol></div>
+<div class="big ok"><div class="big-h">✅ Накрая</div><ol class="steps" start="16">
+<li>Помоли: „Пратете ми всичко това <b>на имейл</b>, заедно с каталога.“</li></ol></div>
+<button class="copy" id="copyQ">Копирай въпросите</button><span class="msg" id="qmsg" role="status"></span>
+</section>
+
+<section class="panel" id="p-firm" hidden></section>
+</main>
+<script>
+{
+const F=[
+{id:'kdcc',n:'KDCC',ico:'✅',fl:'🇧🇬',city:'Пловдив, ул. Прогрес 27',type:'ready',kids:'Готови бебешки шампоани, кремове, лосиони и масла',
+ men:'Готови формули за вакса, масло и балсам за брада, гел и емулсия за бръснене, афтършейв. За коса: шампоани, балсами, маски, серуми, масла. Помада, глина и гел не са посочени.',
+ moq:'Считат в килограми: масла и вакси от 20–100 кг, кремове от 50 кг, течни от 100 кг',docs:'CPSR ✅ · CPNP ✅ · Отговорно лице ✅ (чрез партньора Cosmetics Guard EU)',cert:'не е публично (те са лаборатория, производството е в партньорски цехове)',
+ time:'Готова формула: 3–5 месеца. Нова формула: 9–12 месеца.',tel:['+359884054176'],mail:'office@kd-cc.com',web:'https://kd-cc.com/bg',
+ sh:['Готови формули за брада ✅','Готов бебешки шампоан 👶','Поемат всички документи ✅'],note:'Най-точното попадение: има брада, детско и всички документи на едно място. Питай за помада и глина.'},
+{id:'biopharma',n:'BioPharma Laboratories',ico:'✅',fl:'🇧🇬',city:'Пловдив, ул. В. Левски 260',type:'ready',kids:'',
+ men:'Специалисти по коса: шампоани, балсами, маски, лечения и стилизиращи продукти. Брада няма.',
+ moq:'на сайта не е публично (каталогът Wonnda посочва от 75 кг на продукт)',docs:'Пишат „помощ с регулациите“. CPSR, CPNP и отговорно лице поотделно не са публични.',cert:'GMP, ISO 22716, Vegan Society, Cruelty-Free',
+ tel:['+359887527017','+35932909808'],mail:'',web:'https://biopharmahair.com/#Private-Label-Partners',files:[['https://biopharmahair.com/wp-content/uploads/2026/11/BioPharma-Product-Catalogue-Cosmoprof-Asia-2026.pdf','📄 Каталог (PDF)']],
+ sh:['Готови формули за коса ✅','Има стилизиращи продукти ✅','Имейл няма, пиши през формата на сайта'],note:'Най-силният кандидат за мъжки шампоан и стилизиране. Поискай каталога със стилизиращите продукти.'},
+{id:'woodenspoon',n:'Wooden Spoon',ico:'✅',fl:'🇧🇬',city:'Божурище, ул. Радул Милков 9 (производител: Оренда Груп ООД)',type:'ready',kids:'Готов био бебешки шампоан, био детска паста за зъби, бебешко масло, балсами',
+ men:'Имат категории „За мъже“ и „Грижа за коса“. Брада не е посочена.',
+ moq:'не е публично; пишат, че може да се започне с по-малки партиди',docs:'не е публично',cert:'GMP. Собствените им продукти са с COSMOS Organic. Помагат и с био сертификат за твоя продукт.',
+ tel:['+359882389809','+359882170784'],mail:'info@woodenspoon.eu',web:'https://woodenspoon.eu/private-label/',
+ sh:['Готов детски шампоан 👶','Може с малки партиди','Това НЕ е Orenda Beauty от Пловдив'],note:'Готов био детски шампоан с високо качество, но производството при тях е скъпо. По-изгодно за детско: Odonata (от 100 бр.) или Selfnamed (без минимум).'},
+{id:'branded',n:'Branded Hair Products',ico:'✅',fl:'🇳🇱',city:'Нидерландия, Wormerveer',type:'ready',kids:'',
+ men:'Цяла барбър линия: помада за брада, масло за лице и брада, помади, глина Heavy Clay, Powder Wax, спрей с морска сол, паста, Curl Cream Gel. Имат пробни комплекти за барбъри.',
+ moq:'Готови формули от 12 бр.; адаптирана формула от 400 бр.; нова формула от 1000 бр.',docs:'Пишат, че спазват правилата на ЕС и правят досие (PIF). CPSR, CPNP и отговорно лице не са посочени. При продажба извън Нидерландия отговорността е на марката.',cert:'не е публично',
+ time:'Готовите са на склад, доставка до 3 седмици.',tel:['+31851249039'],mail:'info@brandedhairproducts.com',web:'https://brandedhairproducts.com/en/white-label-barber-products/',
+ warn:'Произвеждат чрез партньори в Европа и Евразия, тоест стоката може да не е от ЕС. Питай къде точно се прави.',
+ sh:['Цяла барбър линия, вкл. помада и глина ✅','От 12 бройки ✅','Документите: питай'],note:'Най-близо до това, което искаш. Идеално за проба с малко бройки.'},
+{id:'realbarber',n:'Real Barber (Fitters)',ico:'✅',fl:'🇩🇪',city:'Германия, Падерборн',type:'ready',kids:'',
+ men:'Масло, балсам, сапун и шампоан за брада, помада, пасти и гелове за коса. Формулата може да се промени само малко.',
+ moq:'Много продукти от 24 или 60 бр.; опаковки от 100 бр.',docs:'CPNP ✅ (те нотифицират) · досие ✅ · Отговорно лице ❌ (изрично отказват) · CPSR: не е публично',cert:'не е публично; произвеждат само в Германия',
+ tel:['+4952549379760'],mail:'',web:'https://www.realbarber.de/bartoel-herstellen-lassen/',
+ sh:['Готови барбър формули ✅','От 24 бройки ✅','Отговорното лице си ти'],note:'Направено за барбъри, с малки серии. Имейл няма, пиши през формата на сайта.'},
+{id:'kfcosmetic',n:'KF-Cosmetic (Ihre Eigenmarke)',ico:'✅',fl:'🇩🇪',city:'Германия, Билефелд',type:'ready',kids:'',
+ men:'Масло за брада, натурално масло за брада, крем за брада (грижа и оформяне). Над 100 изпитани формули общо.',
+ moq:'Готови формули от 30 бр.; собствена марка около 500 бр.',docs:'не е публично',cert:'не е публично; произвеждат в Германия',
+ tel:['+49521451110'],mail:'info@ihre-eigenmarke.de',web:'https://ihre-eigenmarke.de/bartpflege/',
+ sh:['Готови формули за брада ✅','От 30 бройки ✅','Помада и глина няма'],note:'Добро за старт само с масло и крем за брада.'},
+{id:'verylab',n:'The Very Lab',ico:'✅',fl:'🇱🇹',city:'Литва, Каунас',type:'ready',kids:'',
+ men:'Готови: масло за брада, матова помада, помада с блясък, пудра за обем, спрей с морска сол. По поръчка: глина, паста. Има и балсам и шампоан за брада.',
+ moq:'500 бр. на продукт (всеки аромат е отделен продукт)',price:'около €2–6 + ДДС на брой, без опаковката',docs:'CPSR ✅ · CPNP ✅ · Отговорно лице: не е публично',cert:'не е публично',
+ time:'2–8 седмици',tel:['+37065646942'],mail:'hello@theverylab.com',web:'https://theverylab.com/private-label-beard-oil/',
+ sh:['Готови помади и масло за брада ✅','Доклад и CPNP ✅','500 бр. на аромат'],note:'Сериозен производител в ЕС. 500 бройки е много за първата партида. Готовите формули продават и на други марки.'},
+{id:'orenda',n:'Orenda Beauty',ico:'✅',fl:'🇧🇬',city:'Пловдив, ул. Елин Пелин 2',type:'ready',kids:'',
+ men:'Кремове, серуми, масла, гелове, скрабове, тоници по тяхна рецептура. Технолозите ти предлагат най-подходящата формула. Мъжки продукти и брада не са посочени.',
+ moq:'300 бр. на продукт',docs:'Досие ✅ · Оценка за безопасност ✅ · Регистрация в CPNP ✅ (поемат я изцяло)',cert:'не е публично',
+ time:'Производството започва, след като тестваш и одобриш мострата.',tel:['0896779288','+359885657478'],mail:'office@orendabeauty.bg',web:'https://www.orendabeauty.bg/bg-product-details-68.html',
+ sh:['Готова формула като основа ✅','300 бройки за тест на пазара ✅','Поемат всички документи ✅'],note:'Става за масло за брада. За вакса и стилизиране питай. Първият телефон е на Илияна, звъни директно. Помагат и с опаковката и етикета.'},
+{id:'mbn',n:'Made By Nature Labs',ico:'✅',fl:'🇧🇬',city:'България (градът не е посочен)',type:'ready',kids:'Колекция за майка и бебе; продуктите в нея не са описани',
+ men:'Над 400 готови формули. Има мъжка колекция, но продуктите не са изброени. За коса: шампоан, балсам, масло, крем без изплакване.',
+ moq:'500 бр. на продукт',docs:'CPNP ✅ · CPSR и отговорно лице: не е публично',cert:'на сайта им не са посочени (каталогът Wonnda пише GMP и ISO 9001)',
+ time:'6–10 седмици; мостри преди поръчка',tel:['+359882919148'],mail:'sales@madebynaturelabs.com',web:'https://madebynaturelabs.com/pages/white-label-skincare',
+ sh:['400+ готови формули ✅','500 бройки','Има и WhatsApp'],note:'Поискай списъка от мъжката колекция.'},
+{id:'lali',n:"L'ali Lab",ico:'✅',fl:'🇧🇬',city:'София, бул. Г. М. Димитров 57 (лабораторията е в Италия)',type:'ready',kids:'',
+ men:'Коса и скалп: шампоани, масла, спрейове. Брада и стилизиране не са посочени.',
+ moq:'500 бр.',docs:'не е публично',cert:'не е публично',tel:['+359899809889'],mail:'sales@lalilab.co',web:'https://lalilab.co/bg/white-label',
+ sh:['Готови формули за коса ✅','500 бройки','Производство в България'],note:'Подходящ за мъжки шампоан и скалп. Не и за вакси.'},
+{id:'hristina',n:'Hristina Cosmetics (Labelmi)',ico:'✅',fl:'🇧🇬',city:'в подножието на Рила (точният адрес не е публичен)',type:'ready',kids:'Имат категория „Мама и бебе“, но детски продукти за коса не са показани',
+ men:'Онлайн каталог с готови продукти за лице, тяло и коса. Съставът и опаковката на готовите НЕ се променят. Могат да нагласят тяхна базова формула (активни съставки, аромат, масла). Нова формула: от 1000 бр., разработката е 10 € на брой.',
+ moq:'250 бр. на продукт (готови); 1000 бр. (нова формула)',docs:'Досие ✅ · Оценка за безопасност ✅ · CPNP ✅ (поемат изцяло, 250 € на продукт)',cert:'ISO 22716 / GMP',
+ time:'Мостри за 2–3 работни дни (плащат се по цените в сайта). Производство: 2–6 седмици. Плащане: 50% аванс.',tel:[],mail:'sales_hristina@abv.bg',web:'https://labelmi.com/white-label-kozmetichni-producti/',
+ sh:['Готов каталог за коса ✅','250 бройки ✅','Пиши първо САМО на имейл'],note:'Работи за шампоан. За брада питай. Искат първото запитване да е по имейл, после ти дават телефон на човек от екипа.'},
+{id:'odonata',n:'Odonata Cosmetics',ico:'✅',fl:'🇧🇬',city:'София',type:'ready',kids:'Готова бебешка козметика в каталога',
+ men:'Каталог с готови продукти за лице, тяло, коса и бебета. Имат и формули извън каталога. Нова формула: от 500 бр., с такса за до 5 прототипа. Може и „наемна“ формула само за теб в България.',
+ moq:'от 100 бр. за някои готови формули; 500 бр. за нова формула',docs:'Досие ✅ · Оценка за безопасност ✅ · CPNP ✅ (250 € на продукт)',cert:'Работят по GMP / ISO 22716, но базата не е официално сертифицирана',
+ time:'Първи път с всички документи: около 6 месеца. При регистриран продукт: 6–8 седмици. Плащане: 100% аванс под 1000 €, 50% над 1000 €.',tel:['0894715659'],mail:'labcreations.bg@gmail.com',web:'https://odonatacosmetics.com/',
+ files:[['https://phytoessence.my.canva.site/privatelabel','📖 Каталог с готови продукти'],['https://phytoessence.my.canva.site/','📄 Цялата информация']],
+ sh:['Готов каталог за коса и бебета ✅ 👶','От 100 бройки ✅','Поемат всички документи ✅'],note:'Малки бройки и детско на едно място. Брада няма в каталога, питай. Телефонът е на Мирена. Правят и тестове за дразнене и стабилност.'},
+{id:'selfnamed',n:'Selfnamed',ico:'✅',fl:'🇱🇻',city:'Латвия, Рига (склад)',type:'ready',kids:'Готов нежен бебешки шампоан 400 мл и бебешки продукти за баня',
+ men:'Мъжки продукти и брада няма.',moq:'без минимално количество',docs:'Поемат CPNP за ЕС ✅ · CPSR и отговорно лице: не е публично',cert:'ISO 22716',
+ tel:[],mail:'support@selfnamed.com',web:'https://www.selfnamed.com/en/private-label-baby-care-products',
+ sh:['Готов бебешки шампоан 👶','Без минимално количество ✅','Само имейл'],note:'Удобно за проба на детски шампоан с малко бройки.'},
+{id:'dlab',n:'DLAB Custom Cosmetics',ico:'✅',fl:'🇵🇹',city:'Португалия, Порто',type:'ready',kids:'',
+ men:'Готови продукти за коса и брада: масло за коса, шампоан, масло за брада, маска. Стилизиране няма.',
+ moq:'от 100 бр. за избрани продукти',docs:'CPSR ✅ · CPNP „където е нужно“ · Отговорно лице: не е публично',cert:'GMP',
+ tel:[],mail:'support@dlabcosmetics.com',web:'https://dlabcosmetics.com/pages/european-cosmetic-manufacturer',
+ sh:['Готово масло за брада ✅','От 100 бройки','WhatsApp номерът им е американски'],note:'Добро за масло за брада от 100 бр.'},
+{id:'kleine',n:'Kleine Auszeit Naturkosmetik',ico:'✅',fl:'🇩🇪',city:'Германия, Зелигенщат',type:'ready',kids:'Имат детски продукти за баня, за коса не',
+ men:'От мъжките само масло за брада.',moq:'без минимално количество',docs:'Помагат с оценката за безопасност и CPNP ✅ · Отговорно лице: не е публично',cert:'не е публично',
+ tel:['+491723745597'],mail:'info@kleineauszeit-shop.de',web:'https://www.kleineauszeit-shop.de/lohnherstellung/',
+ sh:['Натурално масло за брада ✅','Без минимум ✅'],note:'Само за натурално масло за брада в много малка серия.'},
+{id:'chimatech',n:'Chimatech Cosmetics',ico:'🟡',fl:'🇧🇬',city:'София, бул. Асен Йорданов 14',type:'ready',kids:'',
+ men:'Шампоани, балсами, грижа за скалпа, маски. Мъжки продукти, брада и стилизиране няма. Нагласят готова базова формула или правят по твоя.',
+ moq:'обикновено от около 1000 бр.; най-изгодно от 3000',docs:'CPNP ✅ · досие ✅ · CPSR и отговорно лице: не е публично',cert:'GMP / ISO 22716',
+ tel:['+359887968922','+35929651313'],mail:'marketing@chimatech.bg',web:'http://www.chimatechcosmetics.com/public/index.php/bg/page/kak-rabotim',
+ sh:['Готова основа за шампоан 🟡','От 1000 бройки'],note:'За шампоан и балсам, когато марката порасне.'},
+{id:'ventoni',n:'Ventoni Cosmetics',ico:'✅',fl:'🇧🇬',city:'Рудозем (от 1995 г.)',type:'ready',kids:'Имат детска категория „за цялото семейство“',
+ men:'Готови продукти от портфолиото им: шампоани, серуми за коса, маски, кремове, бои за коса. Имат и собствена мъжка линия. Може да вземеш тяхна база и да смениш аромата или активните съставки (около 1 месец) или да поръчаш нова формула (около 3 месеца). Брада не е посочена.',
+ moq:'Шампоани: 500 кг. Кремове, лосиони, серуми: 1500 бр. или 150 кг. Етикети от 10 бр. с дигитален печат.',docs:'Досие ✅ · Оценка за безопасност ✅ · CPNP ✅',cert:'IFS HPC, ISO 9001, ISO 22716',
+ time:'Проба до 1 седмица. Плащане: 50% аванс, 50% преди изпращане. Експресно: +10%. Нямат склад, стоката тръгва веднага.',tel:['0886333330','0700 10 334'],mail:'shop@ventoni.com',web:'https://www.ventoni.com/',
+ sh:['Готови шампоани и продукти за коса ✅','Мъжко и детско 👶','Поемат всички документи ✅'],note:'Сериозна фабрика за всичко на едно място, но бройките са големи за старт: 500 кг шампоан са хиляди шишета. Първият телефон е на Антон, звъни директно.'},
+{id:'natural',n:'Natural Garden',ico:'🔧',fl:'🇧🇬',city:'Пловдив (с. Калековец)',type:'custom',kids:'',
+ men:'Нямат готови формули. Правят рецепта специално за теб и тя остава твоя, заедно с документите. Лице, тяло, коса.',
+ moq:'гъвкаво, според продукта и опаковката',docs:'Досие ✅ · Оценка за безопасност от магистър-фармацевт ✅ · помагат за CPNP на твое име ✅',cert:'ISO 22716 / GMP',
+ time:'Мостри: около 2 месеца, безплатни. Цялото: 2–3 месеца. Плащаш на етапи. Дизайнът на етикет и кутия е в цената.',tel:['+359882882914'],mail:'',web:'https://naturalgarden.info/',
+ sh:['Рецепта само твоя','Безплатни мостри ✅','Дизайнът е в цената ✅'],note:'Добро за втората стъпка, когато искаш продукт, който никой друг няма. Телефонът е на Явор Генов, звъни директно.'},
+{id:'hybrydowe',n:'Hybrydowe Laboratorium',ico:'🔧',fl:'🇵🇱',city:'Полша, Osolin',type:'custom',kids:'',
+ men:'Отделен раздел за барбъри: шампоани, масла, помади и грижа за коса и брада. Рецептата се прави за теб.',
+ moq:'от 20 бр.',docs:'Доклад за безопасност ✅ · CPNP ✅ (в цената) · Отговорно лице: не е публично',cert:'не е публично',
+ tel:['+48663597933'],mail:'biuro@hybrydowelaboratorium.pl',web:'https://hybrydowelaboratorium.pl/',
+ sh:['Рецепта само за теб','От 20 бройки ✅','Доклад и CPNP ✅'],note:'Най-малката поръчка за собствена рецепта и е насочено към барбъри.'},
+{id:'tsilkov',n:'Tsilkov Cosmetics',ico:'🔧',fl:'🇧🇬',city:'Карлово, ул. Средна гора 33А',type:'custom',kids:'',
+ men:'Грижа за коса (шампоан). Правят нова формула или копие по образец.',moq:'от 3000 бр. на продукт',docs:'Оценка за безопасност ✅ · CPNP ✅ · досие ✅',cert:'ISO 22716, ISO 9001',
+ tel:['+359897917144'],mail:'skincare@tsilkov.com',web:'https://tsilkovcosmetics.eu/private-label/',
+ sh:['Поемат документите ✅','От 3000 бройки'],note:'Бройките са много за старт.'},
+{id:'relina',n:'Relina',ico:'🔧',fl:'🇧🇬',city:'Сливница',type:'custom',kids:'',
+ men:'Всякаква бяла козметика: кремове, серуми, лосиони, шампоани, пасти за зъби. Правят нова формула или нагласят тяхна базова рецепта (добавят екстракти, витамини). Имат каталог с готови формули от 3000 бр., но на сайта си го показват само за добавки. Питай дали има козметика в него.',
+ moq:'по поръчка: смята се индивидуално според продукта и опаковката (на сайта им: обикновено 2000 бр.); готови формули от 3000 бр.',docs:'Сертификат за анализ (COA) за всяка партида ✅ · регулаторно досие ✅ · CPNP и отговорно лице: питай',cert:'ISO 9001, ISO 22716, ISO 13485, GMP, БИО',
+ time:'Партида: 4–8 седмици. Плащане: 50% аванс, 50% преди изпращане. Нямат склад, стоката се взима от тях (EXW).',tel:['+359879343019','+359897868298'],mail:'relina@relina.com',web:'https://relina.com/industries/cosmetics',
+ sh:['Правят шампоани и бяла козметика','От 2000–3000 бройки','Две собствени лаборатории'],note:'Сериозна фабрика с много сертификати, но бройките са големи за старт. Първият телефон е на Боряна Чолакова.'},
+{id:'mps',n:'MPS International',ico:'🔧',fl:'🇵🇱',city:'Полша, Кошалин',type:'custom',kids:'',
+ men:'Почистващ продукт и масла за брада, крем за бръснене, афтършейв, продукти за стилизиране.',moq:'не е публично',docs:'пълна документация; поотделно не е публично',cert:'IFS HPC; линии по Ecocert и COSMOS',
+ tel:['+48943484200'],mail:'office@mps.koszalin.pl',web:'https://mps.koszalin.pl/en/production-of-cosmetics/',
+ sh:['Правят брада и стилизиране','Голям завод'],note:'Вероятно големи бройки.'},
+{id:'farmona',n:'Farmona',ico:'🔧',fl:'🇵🇱',city:'Полша, Краков',type:'custom',kids:'',
+ men:'Масла за брада, пяни и гелове за бръснене, кремове след бръснене.',moq:'не е публично',docs:'Обещават пълен пакет документи и помощ с регистрацията',cert:'не е публично',
+ tel:['+48885710170'],mail:'',web:'https://farmona.pl/private-label',
+ sh:['Правят масла за брада','Голям производител'],note:'Вероятно големи бройки. Телефонът е за износ.'}
+];
+const LV={branded:[1,'от 12 бр.'],realbarber:[1,'от 24 бр.'],kfcosmetic:[1,'от 30 бр.'],kleine:[1,'без минимум'],selfnamed:[1,'без минимум'],hybrydowe:[1,'от 20 бр., но рецептата се прави за теб'],odonata:[1,'от 100 бр. + 250 € регистрация на продукт'],dlab:[1,'от 100 бр.'],
+ hristina:[2,'250 бр. + 250 € регистрация на продукт'],orenda:[2,'300 бр., регистрацията е при тях'],verylab:[2,'500 бр. × €2–6'],mbn:[2,'500 бр.'],lali:[2,'500 бр.'],kdcc:[2,'20–100 кг на партида (стотици бройки) + разработка 3–5 месеца'],biopharma:[2,'около 75 кг на продукт (по каталога Wonnda)'],natural:[2,'рецепта само за теб, но мострите са безплатни и дизайнът е в цената'],
+ woodenspoon:[3,'премиум био производство, по-скъпо'],chimatech:[3,'от около 1000 бр.'],relina:[3,'по поръчка: индивидуално; готови от 3000 бр.; изгодна при големи бройки'],tsilkov:[3,'от 3000 бр.'],ventoni:[3,'500 кг шампоан или 1500 бр. крем'],mps:[3,'голям завод'],farmona:[3,'голям производител']};
+const eur=n=>'💶'.repeat(n);
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tel=t=>`<a class="tel" href="tel:${esc(t.replace(/[^\d+]/g,''))}">📞 ${esc(t)}</a>`;
+const row=f=>`<a class="frow" href="#${f.id}" data-go="${f.id}"><b>${f.ico} ${esc(f.n)} ${f.fl}${f.kids?' 👶':''}</b><span>${esc(f.city)}</span><span>${LV[f.id]?eur(LV[f.id][0])+' ':''}Минимум: ${esc(f.moq)}</span><span>${esc(f.sh[0])}</span><i>›</i></a>`;
+[1,2,3].forEach(n=>{$('#lv'+n).innerHTML=F.filter(f=>LV[f.id]&&LV[f.id][0]===n).map(f=>`<a class="frow" href="#${f.id}" data-go="${f.id}"><b>${f.ico} ${esc(f.n)} ${f.fl}${f.kids?' 👶':''}</b><span>${esc(LV[f.id][1])}</span><i>›</i></a>`).join('')});
+const R=F.filter(f=>f.type==='ready'),C=F.filter(f=>f.type==='custom');
+$('#list-ready').innerHTML=$('#list-ready2').innerHTML=R.map(row).join('');
+$('#list-custom').innerHTML=$('#list-custom2').innerHTML=C.map(row).join('');
+$('#list-kids').innerHTML=F.filter(f=>f.kids).map(f=>`<a class="frow" href="#${f.id}" data-go="${f.id}"><b>${f.ico} ${esc(f.n)} ${f.fl}</b><span>${esc(f.kids)}</span><i>›</i></a>`).join('');
+const firm=f=>`<a class="back" href="#start" data-go="start">‹ Всички фабрики</a>
+<h2>${f.ico} ${esc(f.n)} ${f.fl}</h2>
+<div class="big ok"><div class="big-h">Накратко</div><ul class="steps">${f.sh.map(s=>`<li>${esc(s)}</li>`).join('')}<li>Минимум: ${esc(f.moq)}</li></ul>
+<div class="callrow">${f.tel.map(tel).join(' ')}</div>${f.mail?`<p style="margin:8px 0 0">✉️ <a href="mailto:${esc(f.mail)}">${esc(f.mail)}</a></p>`:''}</div>
+${f.warn?`<div class="big warn"><div class="big-h">⚠️ Внимание</div><p style="margin:0">${esc(f.warn)}</p></div>`:''}
+<div class="files"><div class="files-h">Файлове и линкове</div><ul>${(f.files||[]).map(x=>`<li><a class="btn" href="${esc(x[0])}" target="_blank" rel="noopener">${esc(x[1])} ↗</a></li>`).join('')}<li><a class="btn" href="${esc(f.web)}" target="_blank" rel="noopener">Сайт (оттук е информацията) ↗</a></li></ul></div>
+<dl><dt>Къде</dt><dd>${esc(f.city)}</dd>
+<dt>Какво правят</dt><dd>${esc(f.men)}</dd>
+<dt>За деца</dt><dd>${f.kids?'👶 '+esc(f.kids):'няма или не е публично'}</dd>
+<dt>Начин на работа</dt><dd>${f.type==='ready'?'✅ Имат готови формули, слагаш твоя етикет':'🔧 Правят рецепта по поръчка'}</dd>
+<dt>Минимум</dt><dd>${esc(f.moq)}</dd>${LV[f.id]?`<dt>Цена за старт</dt><dd>${eur(LV[f.id][0])} ${esc(LV[f.id][1])}</dd>`:''}${f.price?`<dt>Цена</dt><dd>${esc(f.price)}</dd>`:''}${f.time?`<dt>Срок</dt><dd>${esc(f.time)}</dd>`:''}
+<dt>Документи</dt><dd>${esc(f.docs)}</dd>
+<dt>Сертификати</dt><dd>${esc(f.cert)}</dd></dl>
+<div class="big"><div class="big-h">За теб, Вени</div><p style="margin:0">${esc(f.note)}</p></div>`;
+const tabs=['start','ready','custom','kids','prices','reg','questions'];
+const show=t=>{const f=F.find(x=>x.id===t);if(!f&&!tabs.includes(t))t='start';
+ document.querySelectorAll('.panel').forEach(p=>p.hidden=true);
+ if(f){$('#p-firm').innerHTML=firm(f);$('#p-firm').hidden=false}else $('#p-'+t).hidden=false;
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t||(!!f&&b.dataset.t===f.type)));
+ try{history.replaceState(null,'','#'+t)}catch(e){}window.scrollTo(0,0)};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go],[data-t]');if(!a)return;e.preventDefault();show(a.dataset.go||a.dataset.t)});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('#copyQ').addEventListener('click',async()=>{const t=[...document.querySelectorAll('#p-questions li')].map((l,i)=>(i+1)+'. '+l.textContent).join('\n');
+ try{await navigator.clipboard.writeText('Въпроси към фабриката:\n'+t);$('#qmsg').textContent='Копирано.'}catch(e){$('#qmsg').textContent='Копирането не е разрешено тук. Маркирай текста ръчно.'}});
+show(location.hash.slice(1)||'start');
+}
+</script>
+</body></html>
